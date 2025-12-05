@@ -15,5 +15,4 @@ Le système repose sur quatre classes principales :
 ## Utilisation
 
 ### Lancer le serveur
-Exécuter la classe :
 
